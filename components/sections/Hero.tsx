@@ -15,7 +15,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative min-h-screen flex flex-col overflow-hidden bg-[#0D1B2A]">
+    <section className="relative min-h-screen flex flex-col overflow-hidden bg-[#FAF7F2]">
 
       {/* Top content */}
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-36 pb-10 w-full">
