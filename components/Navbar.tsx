@@ -67,14 +67,14 @@ export default function Navbar() {
               <div>
                 <div
                   className={`font-display font-semibold text-lg leading-none transition-colors ${
-                    isScrolled ? "text-slate-900" : "text-white"
+                    isScrolled ? "text-slate-900" : "text-slate-900"
                   }`}
                 >
                   Apex Wealth
                 </div>
                 <div
                   className={`text-xs leading-none mt-0.5 transition-colors ${
-                    isScrolled ? "text-slate-500" : "text-white/70"
+                    isScrolled ? "text-slate-500" : "text-slate-500"
                   }`}
                 >
                   Private Advisory
@@ -97,8 +97,8 @@ export default function Navbar() {
                           ? "text-amber-600"
                           : "text-slate-600 hover:text-slate-900"
                         : isActive
-                        ? "text-amber-400"
-                        : "text-white/80 hover:text-white"
+                        ? "text-amber-600"
+                        : "text-slate-600 hover:text-slate-900"
                     }`}
                   >
                     {item.label}
@@ -130,9 +130,7 @@ export default function Navbar() {
             <button
               onClick={() => setIsMobileOpen(!isMobileOpen)}
               className={`lg:hidden p-2 rounded-lg transition-colors ${
-                isScrolled
-                  ? "text-slate-700 hover:bg-slate-100"
-                  : "text-white hover:bg-white/10"
+                "text-slate-700 hover:bg-slate-100"
               }`}
               aria-label="Toggle menu"
             >
@@ -177,3 +175,4 @@ export default function Navbar() {
     </>
   );
 }
+
