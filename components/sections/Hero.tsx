@@ -15,135 +15,98 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800" />
+    <section className="relative min-h-screen flex flex-col overflow-hidden bg-gradient-to-b from-slate-100 to-white">
 
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-1/4 left-1/4 w-80 h-80 bg-blue-500/8 rounded-full blur-3xl" />
-      </div>
+      {/* Top content */}
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-36 pb-10 w-full">
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20">
-        <div className="grid lg:grid-cols-2 gap-20 items-center">
+        <motion.p
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+          className="text-center text-slate-400 text-sm font-medium tracking-[0.3em] uppercase mb-5"
+        >
+          Secure Your
+        </motion.p>
 
-          {/* Left Content */}
-          <div>
-            <motion.p
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
-              className="text-amber-400 text-sm font-semibold tracking-widest uppercase mb-6"
-            >
-              Independent Insurance Advisor — Canada
-            </motion.p>
+        <motion.h1
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.1 }}
+          className="font-display text-center text-6xl sm:text-7xl lg:text-[96px] font-bold text-slate-900 leading-[0.98] mb-7 tracking-tight"
+        >
+          Family Insurance
+        </motion.h1>
 
-            <motion.h1
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.1 }}
-              className="font-display text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.08] mb-6"
-            >
-              Protect your{" "}
-              <span className="block">
-                family.{" "}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-600">
-                  Simply.
-                </span>
-              </span>
-            </motion.h1>
+        <motion.p
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="text-center text-slate-500 text-base sm:text-lg max-w-md mx-auto mb-10 leading-relaxed"
+        >
+          Huroon Ahmed offers honest, independent life insurance plans tailored
+          to your family, your life, and your budget.
+        </motion.p>
 
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.2 }}
-              className="text-lg text-slate-300 leading-relaxed mb-10 max-w-xl"
-            >
-              Huroon Ahmed helps Canadian families find the right life insurance
-              coverage — term, permanent, and critical illness — with honest,
-              independent advice and no pressure. Your first consultation is
-              completely free.
-            </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.3 }}
-              className="flex flex-col sm:flex-row gap-4 mb-12"
-            >
-              <motion.button
-                onClick={() => handleScroll("#contact")}
-                whileHover={{ scale: 1.03 }}
-                whileTap={{ scale: 0.97 }}
-                className="flex items-center justify-center gap-2 px-8 py-4 bg-amber-500 hover:bg-amber-400 text-white font-semibold rounded-full text-base shadow-lg shadow-amber-500/25 transition-colors"
-              >
-                Book Free Consultation
-                <ArrowRight className="w-5 h-5" />
-              </motion.button>
-              <motion.button
-                onClick={() => handleScroll("#services")}
-                whileHover={{ scale: 1.03 }}
-                whileTap={{ scale: 0.97 }}
-                className="flex items-center justify-center gap-2 px-8 py-4 border border-white/20 hover:border-white/40 text-white font-medium rounded-full text-base transition-colors"
-              >
-                See Coverage Options
-              </motion.button>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.7, delay: 0.5 }}
-              className="flex flex-col sm:flex-row gap-5"
-            >
-              {TRUST_BADGES.map((badge) => (
-                <div key={badge} className="flex items-center gap-2">
-                  <CheckCircle className="w-4 h-4 text-amber-400 shrink-0" />
-                  <span className="text-slate-400 text-sm">{badge}</span>
-                </div>
-              ))}
-            </motion.div>
-          </div>
-
-          {/* Right — Stats */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.4 }}
-            className="hidden lg:flex flex-col gap-6"
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.3 }}
+          className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14"
+        >
+          <motion.button
+            onClick={() => handleScroll("#contact")}
+            whileHover={{ scale: 1.03 }}
+            whileTap={{ scale: 0.97 }}
+            className="flex items-center gap-2 px-8 py-4 bg-slate-900 hover:bg-slate-800 text-white font-semibold rounded-full text-base transition-colors shadow-lg shadow-slate-900/15"
           >
-            {[
-              {
-                value: "500+",
-                label: "Families protected across Canada.",
-              },
-              {
-                value: "$0",
-                label: "Cost for your first consultation. No obligation, ever.",
-              },
-              {
-                value: "3",
-                label: "Types of coverage: term life, permanent life, and critical illness.",
-              },
-            ].map((stat, i) => (
-              <motion.div
-                key={stat.value}
-                initial={{ opacity: 0, x: 20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.6, delay: 0.5 + i * 0.12 }}
-                className="flex items-start gap-6 py-6 border-b border-white/8 last:border-0"
-              >
-                <span className="font-display text-5xl font-bold text-amber-400 leading-none w-28 shrink-0">
-                  {stat.value}
-                </span>
-                <p className="text-slate-400 text-base leading-relaxed pt-2">
-                  {stat.label}
-                </p>
-              </motion.div>
-            ))}
-          </motion.div>
+            Get A Quote
+            <ArrowRight className="w-4 h-4" />
+          </motion.button>
+          <motion.button
+            onClick={() => handleScroll("#services")}
+            whileHover={{ scale: 1.03 }}
+            whileTap={{ scale: 0.97 }}
+            className="flex items-center gap-2 px-8 py-4 text-slate-700 font-medium text-base transition-colors hover:text-slate-900"
+          >
+            <span className="w-6 h-6 rounded-full border-2 border-slate-400 flex items-center justify-center">
+              <span className="w-0 h-0 border-t-[5px] border-t-transparent border-b-[5px] border-b-transparent border-l-[8px] border-l-slate-500 ml-0.5" />
+            </span>
+            Explore Plans
+          </motion.button>
+        </motion.div>
 
-        </div>
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.6, delay: 0.5 }}
+          className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-12"
+        >
+          {TRUST_BADGES.map((badge) => (
+            <div key={badge} className="flex items-center gap-2">
+              <CheckCircle className="w-4 h-4 text-amber-500 shrink-0" />
+              <span className="text-slate-400 text-sm">{badge}</span>
+            </div>
+          ))}
+        </motion.div>
       </div>
+
+      {/* Hero image panel */}
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8, delay: 0.4 }}
+        className="mx-4 sm:mx-8 lg:mx-16 rounded-3xl overflow-hidden h-[320px] sm:h-[400px] lg:h-[460px] relative"
+      >
+        <img
+          src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=1400&q=80&fit=crop"
+          alt="Happy family at home"
+          className="absolute inset-0 w-full h-full object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/10 via-transparent to-transparent" />
+      </motion.div>
+
+      <div className="h-16" />
     </section>
   );
 }
