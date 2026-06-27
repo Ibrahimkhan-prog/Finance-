@@ -96,11 +96,6 @@ export default function Services() {
                     </li>
                   ))}
                 </ul>
-
-                <div className="flex items-center gap-2 text-amber-600 text-sm font-semibold group-hover:gap-3 transition-all">
-                  Learn more
-                  <ArrowRight className="w-4 h-4" />
-                </div>
               </motion.div>
             );
           })}
@@ -109,3 +104,4 @@ export default function Services() {
     </section>
   );
 }
+
