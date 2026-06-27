@@ -76,19 +76,7 @@ export default function Hero() {
           </motion.button>
         </motion.div>
 
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.6, delay: 0.5 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-12"
-        >
-          {TRUST_BADGES.map((badge) => (
-            <div key={badge} className="flex items-center gap-2">
-              <CheckCircle className="w-4 h-4 text-amber-500 shrink-0" />
-              <span className="text-slate-400 text-sm">{badge}</span>
-            </div>
-          ))}
-        </motion.div>
+        
       </div>
 
       {/* Hero image panel */}
