@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { Mail, Phone, Clock, MapPin } from "lucide-react";
+import { useState, useRef, useEffect } from "react";
+import { Mail, Phone, Clock, MapPin, ChevronDown } from "lucide-react";
 
 const CONTACT_INFO = [
   { icon: Mail, label: "Email", value: "huroonahmed21@gmail.com" },
@@ -19,6 +19,51 @@ const SERVICES = [
   "General Inquiry",
 ];
 
+function CustomSelect({ value, onChange }: { value: string; onChange: (val: string) => void }) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const handler = (e: MouseEvent) => {
+      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false);
+    };
+    document.addEventListener("mousedown", handler);
+    return () => document.removeEventListener("mousedown", handler);
+  }, []);
+
+  return (
+    <div ref={ref} className="relative">
+      <button
+        type="button"
+        onClick={() => setOpen(!open)}
+        className={`w-full border rounded-lg px-4 py-2.5 text-left flex items-center justify-between focus:outline-none focus:ring-2 focus:ring-amber-500 bg-white transition-colors ${
+          value ? "text-gray-900" : "text-gray-400"
+        } ${open ? "border-amber-500 ring-2 ring-amber-500" : "border-gray-300"}`}
+      >
+        <span>{value || "Select a service"}</span>
+        <ChevronDown className={`w-4 h-4 text-gray-400 transition-transform ${open ? "rotate-180" : ""}`} />
+      </button>
+
+      {open && (
+        <div className="absolute z-50 w-full mt-1 bg-white border border-gray-200 rounded-lg shadow-lg overflow-hidden">
+          {SERVICES.map((s) => (
+            <button
+              key={s}
+              type="button"
+              onClick={() => { onChange(s); setOpen(false); }}
+              className={`w-full text-left px-4 py-3 text-sm transition-colors hover:bg-amber-50 hover:text-amber-700 ${
+                value === s ? "bg-amber-50 text-amber-700 font-medium" : "text-gray-700"
+              }`}
+            >
+              {s}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function Contact() {
   const [formData, setFormData] = useState({
     name: "",
@@ -30,7 +75,7 @@ export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
@@ -72,7 +117,6 @@ export default function Contact() {
     <section id="contact" className="py-20 bg-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        {/* Header */}
         <div className="text-center mb-14">
           <h2 className="text-4xl font-bold text-gray-900 mb-4">Get in Touch</h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
@@ -82,7 +126,6 @@ export default function Contact() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
 
-          {/* Left — contact info */}
           <div className="bg-[#0D1B2A] rounded-2xl p-8 text-white">
             <h3 className="text-2xl font-semibold mb-6">Contact Information</h3>
             <div className="space-y-6">
@@ -100,7 +143,6 @@ export default function Contact() {
             </div>
           </div>
 
-          {/* Right — form */}
           <div className="bg-gray-50 rounded-2xl p-8">
             {submitted ? (
               <div className="flex flex-col items-center justify-center h-full text-center py-12">
@@ -108,9 +150,7 @@ export default function Contact() {
                   <Mail className="w-8 h-8 text-green-600" />
                 </div>
                 <h3 className="text-2xl font-semibold text-gray-900 mb-2">Message Sent!</h3>
-                <p className="text-gray-600">
-                  Thank you for reaching out. I&apos;ll be in touch shortly.
-                </p>
+                <p className="text-gray-600">Thank you for reaching out. I&apos;ll be in touch shortly.</p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-5">
@@ -155,21 +195,11 @@ export default function Contact() {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">
-                    I&apos;m interested in&hellip;
-                  </label>
-                  <select
-                    name="service"
-                    required
+                  <label className="block text-sm font-medium text-gray-700 mb-1">I&apos;m interested in…</label>
+                  <CustomSelect
                     value={formData.service}
-                    onChange={handleChange}
-                    className="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 focus:outline-none focus:ring-2 focus:ring-amber-500 bg-white"
-                  >
-                    <option value="" disabled>Select a service</option>
-                    {SERVICES.map((s) => (
-                      <option key={s} value={s}>{s}</option>
-                    ))}
-                  </select>
+                    onChange={(val) => setFormData((prev) => ({ ...prev, service: val }))}
+                  />
                 </div>
 
                 <div>
