@@ -36,9 +36,9 @@ export default function Services() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="font-display text-4xl sm:text-5xl font-bold text-slate-900 leading-tight mb-6"
           >
-            Comprehensive services,{" "}
+            Three types of coverage.{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-500 to-amber-700">
-              personal attention.
+              One advisor who knows you.
             </span>
           </motion.h2>
           <motion.p
@@ -94,6 +94,7 @@ export default function Services() {
     </section>
   );
 }
+
 
 
 
