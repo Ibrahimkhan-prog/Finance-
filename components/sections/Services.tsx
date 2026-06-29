@@ -29,17 +29,7 @@ export default function Services() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div ref={ref} className="max-w-2xl mb-20">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={isVisible ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6 }}
-            className="flex items-center gap-3 mb-6"
-          >
-            <div className="h-px w-12 bg-amber-500" />
-            <span className="text-amber-600 text-sm font-semibold tracking-widest uppercase">
-              What We Do
-            </span>
-          </motion.div>
+          
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             animate={isVisible ? { opacity: 1, y: 0 } : {}}
@@ -104,4 +94,6 @@ export default function Services() {
     </section>
   );
 }
+
+
 

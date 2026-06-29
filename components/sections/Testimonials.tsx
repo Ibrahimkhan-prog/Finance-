@@ -52,11 +52,11 @@ export default function Testimonials() {
             transition={{ duration: 0.6 }}
             className="flex items-center justify-center gap-3 mb-6"
           >
-            <div className="h-px w-12 bg-amber-500" />
+            
             <span className="text-amber-400 text-sm font-semibold tracking-widest uppercase">
               Client Voices
             </span>
-            <div className="h-px w-12 bg-amber-500" />
+            
           </motion.div>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -150,3 +150,4 @@ export default function Testimonials() {
     </section>
   );
 }
+

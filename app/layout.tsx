@@ -2,32 +2,31 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Apex Wealth Advisory | Private Financial Planning",
+  title: "Huroon Ahmed | Independent Insurance Advisor",
   description:
-    "Independent financial advisory practice helping professionals, families, and business owners build, protect, and transfer wealth with clarity. CFP and CLU certified advisors.",
+    "Huroon Ahmed offers honest, independent life insurance plans tailored to your family, your life, and your budget. Serving clients across Canada.",
   keywords: [
-    "financial advisor",
-    "wealth management",
-    "retirement planning",
     "life insurance",
-    "estate planning",
-    "tax strategy",
-    "private advisory",
+    "term life insurance",
+    "critical illness insurance",
+    "independent insurance advisor",
+    "family insurance Canada",
+    "insurance advisor Montreal",
   ],
-  authors: [{ name: "Apex Wealth Advisory" }],
+  authors: [{ name: "Huroon Ahmed" }],
   openGraph: {
-    title: "Apex Wealth Advisory | Private Financial Planning",
+    title: "Huroon Ahmed | Independent Insurance Advisor",
     description:
-      "Independent advisory practice dedicated to protecting what you've built, growing what you have, and leaving behind what you intend.",
+      "Honest, independent life insurance plans tailored to your family, your life, and your budget.",
     type: "website",
     locale: "en_CA",
-    url: "https://apexwealth.ca",
+    url: "https://finance-five-gray.vercel.app",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Apex Wealth Advisory | Private Financial Planning",
+    title: "Huroon Ahmed | Independent Insurance Advisor",
     description:
-      "Independent advisory practice dedicated to protecting what you've built.",
+      "Honest, independent life insurance plans tailored to your family, your life, and your budget.",
   },
   robots: {
     index: true,
@@ -54,22 +53,15 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "FinancialService",
-              name: "Apex Wealth Advisory",
+              "@type": "InsuranceAgency",
+              name: "Huroon Ahmed Private Advisory",
               description:
-                "Independent financial advisory practice — wealth management, retirement planning, insurance, estate planning, and tax strategy.",
-              address: {
-                "@type": "PostalAddress",
-                streetAddress: "1200 McGill College Ave, Suite 1100",
-                addressLocality: "Montréal",
-                addressRegion: "QC",
-                postalCode: "H3B 4G7",
-                addressCountry: "CA",
-              },
-              telephone: "+15145550180",
-              email: "hello@apexwealth.ca",
-              url: "https://apexwealth.ca",
-              foundingDate: "2015",
+                "Independent insurance advisor helping Canadian families get the right life insurance coverage.",
+              addressLocality: "Montreal",
+              addressRegion: "QC",
+              addressCountry: "CA",
+              email: "huroonahmed21@gmail.com",
+              url: "https://finance-five-gray.vercel.app",
             }),
           }}
         />

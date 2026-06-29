@@ -93,7 +93,7 @@ export default function About() {
               transition={{ duration: 0.6 }}
               className="flex items-center gap-3 mb-6"
             >
-              <div className="h-px w-12 bg-amber-500" />
+              
               <span className="text-amber-600 text-sm font-semibold tracking-widest uppercase">
                 About Huroon
               </span>
