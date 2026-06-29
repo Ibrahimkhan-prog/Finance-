@@ -112,10 +112,10 @@ export default function Results() {
         >
           <div>
             <h3 className="font-display text-2xl sm:text-3xl font-bold text-white mb-3">
-              What could your outcome look like?
+              Ready to find the right coverage?
             </h3>
             <p className="text-slate-400">
-              Every plan starts with a conversation. No commitment required.
+              Book a free call and get a clear picture of your options.
             </p>
           </div>
           <motion.button
@@ -136,4 +136,5 @@ export default function Results() {
     </section>
   );
 }
+
 

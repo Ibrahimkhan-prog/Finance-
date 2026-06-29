@@ -64,7 +64,7 @@ export default function Testimonials() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="font-display text-4xl sm:text-5xl font-bold text-white mb-6"
           >
-            Trusted by those who matter most.
+            What clients say about working with Huroon.
           </motion.h2>
         </div>
 
@@ -150,4 +150,5 @@ export default function Testimonials() {
     </section>
   );
 }
+
 
