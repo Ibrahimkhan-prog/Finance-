@@ -87,7 +87,7 @@ export default function Hero() {
         className="mx-4 sm:mx-8 lg:mx-16 rounded-3xl overflow-hidden h-[320px] sm:h-[400px] lg:h-[460px] relative"
       >
         <img
-          src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1400&q=80&fit=crop"
+          src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1400&q=80&fit=crop"
           alt="Happy family at home"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
@@ -98,4 +98,5 @@ export default function Hero() {
     </section>
   );
 }
+
 
