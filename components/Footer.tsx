@@ -1,13 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
-import { Share2, Globe, Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { NAV_ITEMS } from "@/lib/data";
-
-const SOCIALS = [
-  { icon: Share2, label: "Social", href: "#" },
-  { icon: Globe, label: "Website", href: "#" },
-  { icon: Mail, label: "Email", href: "mailto:hello@apexwealth.ca" },
-];
 
 const LEGAL_LINKS = ["Privacy Policy", "Terms of Service", "Regulatory Disclosures"];
 
@@ -20,7 +14,6 @@ export default function Footer() {
   return (
     <footer className="bg-slate-950 text-slate-400">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Main footer content */}
         <div className="py-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-10 border-b border-white/5">
           {/* Brand */}
           <div className="lg:col-span-1">
@@ -30,31 +23,16 @@ export default function Footer() {
               </div>
               <div>
                 <div className="font-display font-semibold text-lg text-white leading-none">
-                  Haroon Ahmed
+                  Huroon Ahmed
                 </div>
                 <div className="text-xs text-slate-500 mt-0.5">Private Advisory</div>
               </div>
             </div>
             <p className="text-sm leading-relaxed mb-6">
-  Independent insurance advisor helping Canadian families protect what
-  matters most — with honest advice, zero pressure, and a free first
-  consultation.
-</p>
-            <div className="flex gap-3">
-              {SOCIALS.map((social) => {
-                const Icon = social.icon;
-                return (
-                  <a
-                    key={social.label}
-                    href={social.href}
-                    aria-label={social.label}
-                    className="w-9 h-9 rounded-lg bg-white/5 hover:bg-amber-500/20 hover:text-amber-400 flex items-center justify-center transition-colors"
-                  >
-                    <Icon className="w-4 h-4" />
-                  </a>
-                );
-              })}
-            </div>
+              Independent insurance advisor helping Canadian families protect what
+              matters most — with honest advice, zero pressure, and a free first
+              consultation.
+            </p>
           </div>
 
           {/* Navigation */}
@@ -79,12 +57,12 @@ export default function Footer() {
             <p className="text-white text-sm font-semibold mb-5 uppercase tracking-wider">Services</p>
             <ul className="space-y-3">
               {[
-                "Wealth Management",
-                "Retirement Planning",
-                "Life Insurance",
-                "Estate Planning",
-                "Tax Strategy",
-                "Business Advisory",
+                "Term Life Insurance",
+                "Permanent Life Insurance",
+                "Critical Illness Insurance",
+                "Family Protection Planning",
+                "Free Coverage Review",
+                "Free Consultation",
               ].map((service) => (
                 <li key={service}>
                   <span className="text-sm cursor-default hover:text-slate-300 transition-colors">
@@ -101,11 +79,11 @@ export default function Footer() {
             <ul className="space-y-4">
               <li className="flex gap-3 text-sm">
                 <MapPin className="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" />
-                <span>1200 McGill College Ave, Suite 1100<br />Montréal, QC H3B 4G7</span>
+                <span>Montreal, QC — Remote & In-Person</span>
               </li>
               <li className="flex gap-3 text-sm">
                 <Phone className="w-4 h-4 text-amber-500 flex-shrink-0" />
-                <span>+1 (514) 555-0180</span>
+                <span>Available upon booking</span>
               </li>
               <li className="flex gap-3 text-sm">
                 <Mail className="w-4 h-4 text-amber-500 flex-shrink-0" />
@@ -127,8 +105,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-slate-600">
-            © 2026 Apex Wealth Advisory Inc. All rights reserved. Registered
-            financial advisory firm.
+            © 2026 Huroon Ahmed Private Advisory. All rights reserved.
           </p>
           <div className="flex gap-5">
             {LEGAL_LINKS.map((link) => (
@@ -147,9 +124,8 @@ export default function Footer() {
           <p className="text-xs text-slate-700 leading-relaxed">
             <strong className="text-slate-600">Disclaimer:</strong> The
             information on this website is for informational purposes only and
-            does not constitute financial, tax, or legal advice. Past performance
-            is not indicative of future results. Please consult a qualified
-            professional before making any financial decisions.
+            does not constitute financial, tax, or legal advice. Please consult a
+            qualified professional before making any financial decisions.
           </p>
         </div>
       </div>
