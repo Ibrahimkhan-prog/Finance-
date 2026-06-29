@@ -1,4 +1,4 @@
-import type { Service, Testimonial, Stat, NavItem, Project } from "@/types";
+﻿import type { Service, Testimonial, Stat, NavItem, Project } from "@/types";
 
 export const NAV_ITEMS: NavItem[] = [
   { label: "Services", href: "#services" },
@@ -21,7 +21,7 @@ export const SERVICES: Service[] = [
     id: "term-life",
     title: "Term Life Insurance",
     description:
-      "Straightforward, affordable coverage that protects your family for the period they need it most — while your mortgage, dependents, and obligations are at their peak.",
+      "Straightforward, affordable coverage that protects your family for the period they need it most â€” while your mortgage, dependents, and obligations are at their peak.",
     icon: "Shield",
     features: [
       "Coverage tailored to your income and debts",
@@ -47,7 +47,7 @@ export const SERVICES: Service[] = [
     id: "critical-illness",
     title: "Critical Illness Insurance",
     description:
-      "A lump-sum payment if you are diagnosed with a covered illness — giving you the financial freedom to focus on recovery without worrying about income.",
+      "A lump-sum payment if you are diagnosed with a covered illness â€” giving you the financial freedom to focus on recovery without worrying about income.",
     icon: "Heart",
     features: [
       "Coverage for 25+ critical conditions",
@@ -60,7 +60,7 @@ export const SERVICES: Service[] = [
     id: "family-protection",
     title: "Family Protection Planning",
     description:
-      "A complete insurance strategy built around your family's real needs — so that if the unexpected happens, their lifestyle and future are never compromised.",
+      "A complete insurance strategy built around your family's real needs â€” so that if the unexpected happens, their lifestyle and future are never compromised.",
     icon: "Users",
     features: [
       "Needs analysis for your whole household",
@@ -73,7 +73,7 @@ export const SERVICES: Service[] = [
     id: "independent-advice",
     title: "100% Independent Advice",
     description:
-      "Because Huroon is independent, he works for you — not for any single insurance company. That means honest recommendations from across the full market.",
+      "Because Huroon is independent, he works for you â€” not for any single insurance company. That means honest recommendations from across the full market.",
     icon: "CheckCircle",
     features: [
       "Access to all major Canadian insurers",
@@ -148,7 +148,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "2",
-    title: "Critical Illness — Right on Time",
+    title: "Critical Illness â€” Right on Time",
     category: "Critical Illness Insurance",
     description:
       "A 42-year-old client added critical illness coverage during a routine review. Eight months later, he was diagnosed with a covered condition.",
@@ -179,7 +179,7 @@ export const FAQ_ITEMS = [
   {
     question: "Is the consultation really free?",
     answer:
-      "Yes, completely. There is no fee, no obligation, and no pressure. The first meeting is simply a conversation to understand your situation. You leave with a clearer picture of your options — whether you move forward or not.",
+      "Yes, completely. There is no fee, no obligation, and no pressure. The first meeting is simply a conversation to understand your situation. You leave with a clearer picture of your options â€” whether you move forward or not.",
   },
   {
     question: "What does it mean that you are independent?",
@@ -194,12 +194,12 @@ export const FAQ_ITEMS = [
   {
     question: "What is the difference between term and permanent life insurance?",
     answer:
-      "Term insurance covers you for a set period — typically 10, 20, or 30 years — and is the most affordable way to get high coverage. Permanent insurance covers you for life and builds cash value over time. The right choice depends on your goals, and Huroon will walk you through both.",
+      "Term insurance covers you for a set period â€” typically 10, 20, or 30 years â€” and is the most affordable way to get high coverage. Permanent insurance covers you for life and builds cash value over time. The right choice depends on your goals, and Huroon will walk you through both.",
   },
   {
     question: "What does critical illness insurance cover?",
     answer:
-      "Critical illness insurance pays a tax-free lump sum if you are diagnosed with a covered condition such as cancer, heart attack, or stroke. You can use the money however you need — to cover lost income, medical costs, or anything else.",
+      "Critical illness insurance pays a tax-free lump sum if you are diagnosed with a covered condition such as cancer, heart attack, or stroke. You can use the money however you need â€” to cover lost income, medical costs, or anything else.",
   },
   {
     question: "How quickly can I get covered?",

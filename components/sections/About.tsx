@@ -2,15 +2,13 @@
 import { motion } from "framer-motion";
 import { Award, Users, ThumbsUp, Zap } from "lucide-react";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
-import { useCountUp } from "@/hooks/useCountUp";
 import { STATS } from "@/lib/data";
 
 function StatCounter({ stat }: { stat: (typeof STATS)[0] }) {
-  const { count, ref } = useCountUp(stat.value, 2000);
   return (
-    <div ref={ref} className="text-center p-6 rounded-2xl bg-white shadow-sm border border-slate-100">
+    <div className="text-center p-6 rounded-2xl bg-white shadow-sm border border-slate-100">
       <div className="font-display text-4xl font-bold text-slate-900 mb-1">
-        {stat.suffix === "$" ? stat.suffix : ""}{count}{stat.suffix !== "$" ? stat.suffix : ""}
+        {stat.suffix === "$" ? stat.suffix : ""}{stat.value}{stat.suffix !== "$" ? stat.suffix : ""}
       </div>
       <div className="text-slate-500 text-sm">{stat.label}</div>
     </div>
@@ -91,9 +89,8 @@ export default function About() {
               initial={{ opacity: 0, y: 20 }}
               animate={isVisible ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6 }}
-              className="flex items-center gap-3 mb-6"
+              className="mb-6"
             >
-              
               <span className="text-amber-600 text-sm font-semibold tracking-widest uppercase">
                 About Huroon
               </span>
