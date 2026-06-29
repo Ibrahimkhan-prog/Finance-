@@ -70,14 +70,14 @@ export default function Navbar() {
                     isScrolled ? "text-slate-900" : "text-slate-900"
                   }`}
                 >
-                  Apex Wealth
+                  Huroon Ahmed
                 </div>
                 <div
                   className={`text-xs leading-none mt-0.5 transition-colors ${
                     isScrolled ? "text-slate-500" : "text-slate-500"
                   }`}
                 >
-                  Private Advisory
+                  Insurance Advisor
                 </div>
               </div>
             </motion.a>
@@ -175,4 +175,5 @@ export default function Navbar() {
     </>
   );
 }
+
 
