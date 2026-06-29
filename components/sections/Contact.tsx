@@ -83,7 +83,7 @@ export default function Contact() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
 
           {/* Left — contact info */}
-          <div className="bg-gradient-to-br from-amber-500 to-amber-700 rounded-2xl p-8 text-white">
+          <div className="bg-[#0D1B2A] rounded-2xl p-8 text-white">
             <h3 className="text-2xl font-semibold mb-6">Contact Information</h3>
             <div className="space-y-6">
               {CONTACT_INFO.map(({ icon: Icon, label, value }) => (
