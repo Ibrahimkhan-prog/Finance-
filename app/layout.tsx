@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import CallPopup from "@/components/CallPopup";
+import ScrollToTop from "@/components/ui/ScrollToTop";
 
 export const metadata: Metadata = {
   title: "Huroon Ahmed | Independent Insurance Advisor",
@@ -61,12 +65,19 @@ export default function RootLayout({
               addressRegion: "QC",
               addressCountry: "CA",
               email: "huroonahmed21@gmail.com",
+              telephone: "+1-601-552-3009",
               url: "https://finance-five-gray.vercel.app",
             }),
           }}
         />
       </head>
-      <body>{children}</body>
+      <body>
+        <Navbar />
+        <main>{children}</main>
+        <Footer />
+        <CallPopup />
+        <ScrollToTop />
+      </body>
     </html>
   );
 }

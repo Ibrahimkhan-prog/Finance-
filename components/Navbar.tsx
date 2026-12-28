@@ -1,179 +1,75 @@
 "use client";
-import { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, ChevronRight } from "lucide-react";
-import { NAV_ITEMS } from "@/lib/data";
+import { useState } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Menu, Phone, X } from "lucide-react";
+import { PAGES, PHONE_DISPLAY, PHONE_HREF } from "@/lib/site";
 
 export default function Navbar() {
-  const [isScrolled, setIsScrolled] = useState(false);
-  const [isMobileOpen, setIsMobileOpen] = useState(false);
-  const [activeSection, setActiveSection] = useState("");
+  const [open, setOpen] = useState(false);
+  const pathname = usePathname();
 
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
-
-      // Active section detection
-      const sections = NAV_ITEMS.map((item) => item.href.replace("#", ""));
-      for (const section of sections.reverse()) {
-        const el = document.getElementById(section);
-        if (el && window.scrollY >= el.offsetTop - 120) {
-          setActiveSection(section);
-          break;
-        }
-      }
-    };
-
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
-  const handleNavClick = (href: string) => {
-    setIsMobileOpen(false);
-    const id = href.replace("#", "");
-    const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth" });
-    }
-  };
+  const linkClass = (href: string) =>
+    `text-sm font-medium ${
+      pathname === href ? "text-amber-600" : "text-slate-600 hover:text-slate-900"
+    }`;
 
   return (
-    <>
-      <motion.header
-        initial={{ y: -100 }}
-        animate={{ y: 0 }}
-        transition={{ duration: 0.6, ease: "easeOut" }}
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          isScrolled
-            ? "bg-white/95 backdrop-blur-md shadow-lg shadow-slate-900/5 border-b border-slate-100"
-            : "bg-transparent"
-        }`}
-      >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-20">
-            {/* Logo */}
-            <motion.a
-              href="#"
-              onClick={(e) => {
-                e.preventDefault();
-                window.scrollTo({ top: 0, behavior: "smooth" });
-              }}
-              className="flex items-center gap-3"
-              whileHover={{ scale: 1.02 }}
-            >
-              <div className="w-9 h-9 bg-gradient-to-br from-amber-500 to-amber-700 rounded-lg flex items-center justify-center shadow-lg shadow-amber-500/30">
-                <span className="text-white font-display font-bold text-sm">A</span>
-              </div>
-              <div>
-                <div
-                  className={`font-display font-semibold text-lg leading-none transition-colors ${
-                    isScrolled ? "text-slate-900" : "text-slate-900"
-                  }`}
-                >
-                  Huroon Ahmed
-                </div>
-                <div
-                  className={`text-xs leading-none mt-0.5 transition-colors ${
-                    isScrolled ? "text-slate-500" : "text-slate-500"
-                  }`}
-                >
-                  Insurance Advisor
-                </div>
-              </div>
-            </motion.a>
-
-            {/* Desktop Nav */}
-            <nav className="hidden lg:flex items-center gap-8">
-              {NAV_ITEMS.map((item) => {
-                const sectionId = item.href.replace("#", "");
-                const isActive = activeSection === sectionId;
-                return (
-                  <button
-                    key={item.href}
-                    onClick={() => handleNavClick(item.href)}
-                    className={`text-sm font-medium transition-all duration-200 relative py-1 ${
-                      isScrolled
-                        ? isActive
-                          ? "text-amber-600"
-                          : "text-slate-600 hover:text-slate-900"
-                        : isActive
-                        ? "text-amber-600"
-                        : "text-slate-600 hover:text-slate-900"
-                    }`}
-                  >
-                    {item.label}
-                    {isActive && (
-                      <motion.div
-                        layoutId="activeIndicator"
-                        className="absolute -bottom-0.5 left-0 right-0 h-0.5 bg-amber-500 rounded-full"
-                      />
-                    )}
-                  </button>
-                );
-              })}
-            </nav>
-
-            {/* CTA */}
-            <div className="hidden lg:flex items-center gap-4">
-              <motion.button
-                onClick={() => handleNavClick("#contact")}
-                whileHover={{ scale: 1.03 }}
-                whileTap={{ scale: 0.97 }}
-                className="flex items-center gap-2 px-5 py-2.5 bg-amber-500 hover:bg-amber-600 text-white text-sm font-semibold rounded-full shadow-lg shadow-amber-500/30 transition-colors"
-              >
-                Free Consultation
-                <ChevronRight className="w-4 h-4" />
-              </motion.button>
-            </div>
-
-            {/* Mobile Toggle */}
-            <button
-              onClick={() => setIsMobileOpen(!isMobileOpen)}
-              className={`lg:hidden p-2 rounded-lg transition-colors ${
-                "text-slate-700 hover:bg-slate-100"
-              }`}
-              aria-label="Toggle menu"
-            >
-              {isMobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
+    <header className="sticky top-0 z-50 border-b border-slate-100 bg-white/95 backdrop-blur-md">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+        <Link href="/" className="flex items-center gap-3">
+          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-amber-500 to-amber-700">
+            <span className="font-display text-sm font-bold text-white">A</span>
           </div>
-        </div>
-      </motion.header>
+          <div>
+            <div className="font-display text-lg font-semibold leading-none text-slate-900">
+              Huroon Ahmed
+            </div>
+            <div className="mt-0.5 text-xs leading-none text-slate-500">Insurance Advisor</div>
+          </div>
+        </Link>
 
-      {/* Mobile Menu */}
-      <AnimatePresence>
-        {isMobileOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
-            transition={{ duration: 0.25 }}
-            className="fixed inset-x-0 top-20 z-40 bg-white/98 backdrop-blur-md border-b border-slate-100 shadow-xl lg:hidden"
+        <nav className="hidden items-center gap-8 lg:flex">
+          {PAGES.map((page) => (
+            <Link key={page.href} href={page.href} className={linkClass(page.href)}>
+              {page.label}
+            </Link>
+          ))}
+        </nav>
+
+        <div className="flex items-center gap-2">
+          <a
+            href={PHONE_HREF}
+            aria-label={`Call ${PHONE_DISPLAY}`}
+            className="flex items-center gap-2 rounded-full bg-amber-500 px-4 py-2.5 text-sm font-semibold text-white hover:bg-amber-600"
           >
-            <nav className="max-w-7xl mx-auto px-4 py-6 flex flex-col gap-1">
-              {NAV_ITEMS.map((item) => (
-                <button
-                  key={item.href}
-                  onClick={() => handleNavClick(item.href)}
-                  className="text-left px-4 py-3 text-slate-700 hover:text-amber-600 hover:bg-amber-50 rounded-xl text-sm font-medium transition-colors"
-                >
-                  {item.label}
-                </button>
-              ))}
-              <div className="mt-4 pt-4 border-t border-slate-100">
-                <button
-                  onClick={() => handleNavClick("#contact")}
-                  className="w-full py-3 bg-amber-500 hover:bg-amber-600 text-white font-semibold rounded-xl transition-colors text-sm"
-                >
-                  Book Free Consultation
-                </button>
-              </div>
-            </nav>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </>
+            <Phone className="h-4 w-4" />
+            <span className="hidden sm:inline">{PHONE_DISPLAY}</span>
+          </a>
+          <button
+            onClick={() => setOpen(!open)}
+            aria-label="Toggle menu"
+            className="rounded-lg p-2 text-slate-700 hover:bg-slate-100 lg:hidden"
+          >
+            {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+          </button>
+        </div>
+      </div>
+
+      {open && (
+        <nav className="flex flex-col gap-4 border-t border-slate-100 bg-white px-6 py-5 lg:hidden">
+          {PAGES.map((page) => (
+            <Link
+              key={page.href}
+              href={page.href}
+              onClick={() => setOpen(false)}
+              className={linkClass(page.href)}
+            >
+              {page.label}
+            </Link>
+          ))}
+        </nav>
+      )}
+    </header>
   );
 }
-
-
