@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { EMAIL, PHONE_DISPLAY } from "@/lib/site";
+import { PHONE_DISPLAY } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Policies | PlansTrack",
@@ -14,7 +14,7 @@ const SECTIONS = [
       "We collect the information you give us through this website: your name, phone number, email address, the coverage you are interested in and any message you write.",
       "We use it to reply to you, prepare quotes and follow up on your request. We do not sell it. We share it only with insurers or service providers when this is needed to handle your request, or when the law requires it.",
       "Form submissions are delivered through a third-party form service (Web3Forms). Some service providers may process information outside Quebec.",
-      "You can ask to see, correct or delete your information, or withdraw your consent, by contacting the person responsible for privacy, Huroon Ahmed, using the details below.",
+      "You can ask to see, correct or delete your information, or withdraw your consent, by contacting our privacy officer at the number below.",
     ],
   },
   {
@@ -30,8 +30,8 @@ const SECTIONS = [
     id: "disclosures",
     title: "Regulatory Disclosures",
     paragraphs: [
-      "PlansTrack is run by Huroon Ahmed, an independent insurance advisor based in Montreal, Quebec.",
-      "When a policy is issued, the advisor is usually paid a commission by the insurer. You can ask how he is paid at any time.",
+      "PlansTrack is an independent service based in Montreal, Quebec.",
+      "When a policy is issued, the advisor is usually paid a commission by the insurer. You can ask how the advisor is paid at any time.",
       "Availability of products depends on where you live and on the licences held by the advisor.",
     ],
   },
@@ -61,7 +61,7 @@ export default function Policies() {
 
         <div className="mt-12 rounded-2xl bg-[#FAF7F2] p-6 text-slate-600">
           <h2 className="font-semibold text-slate-900">Contact us</h2>
-          <p className="mt-2 text-sm">{PHONE_DISPLAY} · {EMAIL} · Montreal, QC</p>
+          <p className="mt-2 text-sm">{PHONE_DISPLAY} · Montreal, QC</p>
         </div>
       </div>
     </section>
