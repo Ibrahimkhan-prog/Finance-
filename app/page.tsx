@@ -2,7 +2,7 @@ import {
   BadgeCheck, ClipboardList, FileText, HandCoins, Handshake, Lock, Phone, UserSearch,
 } from "lucide-react";
 import QuoteForm from "@/components/quote/QuoteForm";
-import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/site";
+import { ADVISOR, PHONE_DISPLAY, PHONE_HREF } from "@/lib/site";
 
 const TRUST = [
   { icon: BadgeCheck, title: "Licensed Advisor", text: "Advice from a licensed insurance advisor." },
@@ -47,6 +47,10 @@ export default function Home() {
       <section className="bg-[#FAF7F2]">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-24">
           <div>
+            <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-amber-700">
+              {ADVISOR.name}, independent insurance advisor · Serving Quebec
+              {ADVISOR.licence && ` · Licence no. ${ADVISOR.licence}`}
+            </p>
             <h1 className="font-display text-4xl font-bold leading-tight text-slate-900 sm:text-6xl">
               Life Insurance Quotes, <span className="gradient-text">Free</span>
             </h1>

@@ -1,10 +1,13 @@
 "use client";
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { Phone, X } from "lucide-react";
 import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/site";
 
 export default function CallPopup() {
   const [open, setOpen] = useState(true);
+
+  const pathname = usePathname();
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -14,7 +17,7 @@ export default function CallPopup() {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  if (!open) return null;
+  if (!open || pathname === "/tracking") return null;
 
   return (
     <div

@@ -9,7 +9,7 @@ import ScrollToTop from "@/components/ui/ScrollToTop";
 export const metadata: Metadata = {
   title: "PlansTrack | Independent Insurance Advice",
   description:
-    "PlansTrack offers honest, independent life insurance plans tailored to your family, your life, and your budget. Serving clients across Canada.",
+    "PlansTrack offers honest, independent life insurance plans tailored to your family, your life, and your budget. Serving clients in Quebec.",
   keywords: [
     "life insurance",
     "term life insurance",

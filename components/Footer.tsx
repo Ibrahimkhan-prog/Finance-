@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
+import { LEGAL_PAGES } from "@/lib/legal";
 import { EMAIL, PAGES, PHONE_DISPLAY, PHONE_HREF } from "@/lib/site";
 
 export default function Footer() {
@@ -17,7 +18,7 @@ export default function Footer() {
           <div>
             <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-white">Pages</p>
             <ul className="space-y-3">
-              {PAGES.map((page) => (
+              {[...PAGES, ...LEGAL_PAGES].map((page) => (
                 <li key={page.href}>
                   <Link href={page.href} className="text-sm hover:text-amber-400">
                     {page.label}
