@@ -65,6 +65,7 @@ export default function RootLayout({
               addressLocality: "Montreal",
               addressRegion: "QC",
               addressCountry: "CA",
+              email: "huroonahmed21@gmail.com",
               telephone: "+1-601-552-3009",
               url: "https://finance-five-gray.vercel.app",
             }),

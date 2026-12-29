@@ -42,7 +42,7 @@ export default function CallPopup() {
           Call Us
         </h2>
         <p className="mt-2 text-sm text-slate-500">
-          Connect with our helpdesk now
+          Questions about your coverage? The consultation is free.
         </p>
         <p className="mt-4 text-2xl font-bold text-slate-900">{PHONE_DISPLAY}</p>
         <a
