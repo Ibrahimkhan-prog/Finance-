@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import Disclaimer from "@/components/Disclaimer";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CallPopup from "@/components/CallPopup";
 import ScrollToTop from "@/components/ui/ScrollToTop";
 
 export const metadata: Metadata = {
-  title: "Huroon Ahmed | Independent Insurance Advisor",
+  title: "PlansTrack | Independent Insurance Advice",
   description:
-    "Huroon Ahmed offers honest, independent life insurance plans tailored to your family, your life, and your budget. Serving clients across Canada.",
+    "PlansTrack offers honest, independent life insurance plans tailored to your family, your life, and your budget. Serving clients across Canada.",
   keywords: [
     "life insurance",
     "term life insurance",
@@ -17,9 +18,9 @@ export const metadata: Metadata = {
     "family insurance Canada",
     "insurance advisor Montreal",
   ],
-  authors: [{ name: "Huroon Ahmed" }],
+  authors: [{ name: "PlansTrack" }],
   openGraph: {
-    title: "Huroon Ahmed | Independent Insurance Advisor",
+    title: "PlansTrack | Independent Insurance Advice",
     description:
       "Honest, independent life insurance plans tailored to your family, your life, and your budget.",
     type: "website",
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Huroon Ahmed | Independent Insurance Advisor",
+    title: "PlansTrack | Independent Insurance Advice",
     description:
       "Honest, independent life insurance plans tailored to your family, your life, and your budget.",
   },
@@ -58,7 +59,7 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "InsuranceAgency",
-              name: "Huroon Ahmed Private Advisory",
+              name: "PlansTrack",
               description:
                 "Independent insurance advisor helping Canadian families get the right life insurance coverage.",
               addressLocality: "Montreal",
@@ -72,6 +73,7 @@ export default function RootLayout({
         />
       </head>
       <body>
+        <Disclaimer />
         <Navbar />
         <main>{children}</main>
         <Footer />

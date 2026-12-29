@@ -51,7 +51,7 @@ export default function QuoteForm() {
 
       {status === "sent" ? (
         <p className="mt-4 text-slate-600">
-          Thank you. Your request was sent and Huroon will contact you.
+          Thank you. Your request was sent and we will contact you.
         </p>
       ) : step === 1 ? (
         <>

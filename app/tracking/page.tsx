@@ -3,7 +3,7 @@ import { Phone } from "lucide-react";
 import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Application Tracking | Huroon Ahmed",
+  title: "Application Tracking | PlansTrack",
   description: "Call to check the status of your insurance application.",
 };
 

@@ -18,7 +18,7 @@ const REASONS = [
 
 const STEPS = [
   { icon: ClipboardList, title: "Tell us what you need", text: "Choose a coverage type and leave your contact details." },
-  { icon: Phone, title: "Talk with Huroon", text: "Go over your family, budget and goals on a short call." },
+  { icon: Phone, title: "Talk with an advisor", text: "Go over your family, budget and goals on a short call." },
   { icon: FileText, title: "Compare and decide", text: "Review your options and choose what fits, at your own pace." },
 ];
 

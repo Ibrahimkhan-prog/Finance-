@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { EMAIL, PHONE_DISPLAY } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Policies | Huroon Ahmed",
+  title: "Policies | PlansTrack",
   description: "Privacy policy, terms of service and disclosures.",
 };
 
@@ -30,7 +30,7 @@ const SECTIONS = [
     id: "disclosures",
     title: "Regulatory Disclosures",
     paragraphs: [
-      "Huroon Ahmed is an independent insurance advisor based in Montreal, Quebec.",
+      "PlansTrack is run by Huroon Ahmed, an independent insurance advisor based in Montreal, Quebec.",
       "When a policy is issued, the advisor is usually paid a commission by the insurer. You can ask how he is paid at any time.",
       "Availability of products depends on where you live and on the licences held by the advisor.",
     ],

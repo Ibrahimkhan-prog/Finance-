@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-10 border-b border-white/5 py-14 md:grid-cols-3">
           <div>
-            <div className="font-display text-lg font-semibold text-white">Huroon Ahmed</div>
+            <div className="font-display text-lg font-semibold text-white">PlansTrack</div>
             <p className="mt-3 text-sm leading-relaxed">
               Independent insurance advisor helping Canadian families protect what matters most.
             </p>
@@ -51,7 +51,7 @@ export default function Footer() {
             The information on this website is general and is not financial, tax or legal advice.
             Coverage, rates and eligibility depend on the insurer and on underwriting.
           </p>
-          <p>© 2026 Huroon Ahmed Private Advisory. All rights reserved.</p>
+          <p>© 2026 PlansTrack. All rights reserved.</p>
         </div>
       </div>
     </footer>
