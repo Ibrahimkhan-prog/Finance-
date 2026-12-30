@@ -13,7 +13,6 @@ export const metadata: Metadata = {
   keywords: [
     "life insurance",
     "term life insurance",
-    "critical illness insurance",
     "independent insurance advisor",
     "family insurance Canada",
     "insurance advisor Montreal",

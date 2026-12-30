@@ -1,12 +1,12 @@
 "use client";
 import { useState } from "react";
-import { ArrowLeft, ArrowRight, HeartPulse, Landmark, Shield, Users } from "lucide-react";
+import { ArrowLeft, ArrowRight, Car, Landmark, Shield, Users } from "lucide-react";
 import { PHONE_DISPLAY, PHONE_HREF, WEB3FORMS_KEY } from "@/lib/site";
 
 const TYPES = [
   { label: "Term Life", icon: Shield },
   { label: "Permanent Life", icon: Landmark },
-  { label: "Critical Illness", icon: HeartPulse },
+  { label: "Car (Demo)", icon: Car },
   { label: "Family Protection", icon: Users },
 ];
 
@@ -74,9 +74,14 @@ export default function QuoteForm() {
               </button>
             ))}
           </div>
+          {type === "Car (Demo)" && (
+            <p className="mt-4 text-sm text-slate-500">
+              Car insurance is shown as a demo only. It is not offered and no request is sent.
+            </p>
+          )}
           <button
             type="button"
-            disabled={!type}
+            disabled={!type || type === "Car (Demo)"}
             onClick={() => setStep(2)}
             className="mt-5 flex w-full items-center justify-center gap-2 rounded-full bg-slate-900 py-3.5 font-semibold text-white disabled:opacity-40"
           >
