@@ -41,9 +41,9 @@ export default function Navbar() {
           <a
             href={PHONE_HREF}
             aria-label={`Call ${PHONE_DISPLAY}`}
-            className="flex items-center gap-2 rounded-full bg-amber-500 px-4 py-2.5 text-sm font-semibold text-white hover:bg-amber-600"
+            className="flex items-center gap-2 whitespace-nowrap rounded-full bg-amber-500 px-3 sm:px-4 py-2.5 text-sm font-semibold text-white hover:bg-amber-600"
           >
-            <Phone className="h-4 w-4" />
+            <Phone className="hidden h-4 w-4 sm:block" />
             <span>{PHONE_DISPLAY}</span>
           </a>
           <button
