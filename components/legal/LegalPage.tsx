@@ -1,4 +1,4 @@
-import { PHONE_DISPLAY, EMAIL } from "@/lib/site";
+import { PHONE_DISPLAY } from "@/lib/site";
 
 export default function LegalPage({ title, paragraphs }: { title: string; paragraphs: string[] }) {
   return (
@@ -9,7 +9,7 @@ export default function LegalPage({ title, paragraphs }: { title: string; paragr
           <p key={p} className="mt-5 leading-relaxed text-slate-600">{p}</p>
         ))}
         <p className="mt-10 rounded-2xl bg-[#FAF7F2] p-6 text-sm text-slate-600">
-          Questions: {PHONE_DISPLAY} · {EMAIL}
+          Demo number: {PHONE_DISPLAY}
         </p>
       </div>
     </section>

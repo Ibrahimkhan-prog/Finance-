@@ -1,23 +1,23 @@
-import type { Metadata } from "next";
-import Link from "next/link";
-
-export const metadata: Metadata = { title: "Orders & Refunds | PlansTrack" };
+const STATUS = [
+  { label: "Application received", done: true },
+  { label: "Under review", done: true },
+  { label: "Policy issued", done: false },
+];
 
 export default function Tracking() {
   return (
     <section className="bg-[#FAF7F2] px-4 py-24">
-      <div className="mx-auto max-w-2xl rounded-3xl bg-white p-8 text-center shadow-xl sm:p-12">
-        <h1 className="font-display text-3xl font-bold text-slate-900">Orders and Refunds</h1>
-        <p className="mt-5 leading-relaxed text-slate-600">
-          Our service is advisory only. We do not sell products, take orders or issue refunds,
-          so there is nothing to track here.
-        </p>
-        <p className="mt-4 leading-relaxed text-slate-600">
-          For an order or a refund, contact the company you paid.
-        </p>
-        <Link href="/" className="mt-8 inline-block rounded-full bg-slate-900 px-8 py-3 font-semibold text-white">
-          Back to Home
-        </Link>
+      <div className="mx-auto max-w-xl rounded-3xl bg-white p-8 shadow-xl">
+        <h1 className="font-display text-3xl font-bold text-slate-900">Track Application</h1>
+        <p className="mt-3 text-slate-500">Sample application DEMO-1001. This is not real data.</p>
+        <ul className="mt-6 space-y-4">
+          {STATUS.map((s) => (
+            <li key={s.label} className="flex items-center gap-3 text-slate-700">
+              <span className={`h-4 w-4 rounded-full ${s.done ? "bg-amber-500" : "bg-slate-200"}`} />
+              {s.label}
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

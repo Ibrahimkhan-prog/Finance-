@@ -19,13 +19,13 @@ export default function Navbar() {
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-3">
           <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-amber-500 to-amber-700">
-            <span className="font-display text-sm font-bold text-white">P</span>
+            <span className="font-display text-sm font-bold text-white">D</span>
           </div>
           <div>
             <div className="font-display text-lg font-semibold leading-none text-slate-900">
-              PlansTrack
+              DemoDrive
             </div>
-            <div className="mt-0.5 text-xs leading-none text-slate-500">Insurance Advisor</div>
+            <div className="mt-0.5 text-xs leading-none text-slate-500">Demo Site</div>
           </div>
         </Link>
 
@@ -44,7 +44,7 @@ export default function Navbar() {
             className="flex items-center gap-2 rounded-full bg-amber-500 px-4 py-2.5 text-sm font-semibold text-white hover:bg-amber-600"
           >
             <Phone className="h-4 w-4" />
-            <span className="hidden sm:inline">{PHONE_DISPLAY}</span>
+            <span>{PHONE_DISPLAY}</span>
           </a>
           <button
             onClick={() => setOpen(!open)}
