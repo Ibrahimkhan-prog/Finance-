@@ -13,7 +13,7 @@ const SECTIONS = [
     paragraphs: [
       "We collect the information you give us through this website: your name, phone number, email address, the coverage you are interested in and any message you write.",
       "We use it to reply to you, prepare quotes and follow up on your request. We do not sell it. We share it only with insurers or service providers when this is needed to handle your request, or when the law requires it.",
-      "Form submissions are delivered through a third-party form service (Web3Forms). Some service providers may process information outside Quebec.",
+      "Form submissions are delivered through a third-party form service (Web3Forms). Some service providers may process information.",
       "You can ask to see, correct or delete your information, or withdraw your consent, by contacting the person responsible for privacy, Huroon Ahmed, using the details below.",
     ],
   },
@@ -30,7 +30,7 @@ const SECTIONS = [
     id: "disclosures",
     title: "Regulatory Disclosures",
     paragraphs: [
-      "PlansTrack is run by Huroon Ahmed, an independent insurance advisor based in Montreal, Quebec.",
+      "PlansTrack is run by an independent insurance advisor."
       "When a policy is issued, the advisor is usually paid a commission by the insurer. You can ask how he is paid at any time.",
       "Availability of products depends on where you live and on the licences held by the advisor.",
     ],
