@@ -4,7 +4,6 @@ import { useState, useRef, useEffect } from "react";
 import { Mail, Phone, Clock, MapPin, ChevronDown } from "lucide-react";
 
 const CONTACT_INFO = [
-  { icon: Mail, label: "Email", value: "huroonahmed21@gmail.com" },
   { icon: Phone, label: "Phone", value: "Available upon booking" },
   { icon: Clock, label: "Availability", value: "Mon–Fri plus evenings\nWeekends available" },
   { icon: MapPin, label: "Service Area", value: "Serving clients across Canada\nConsultations in-person or remote" },
