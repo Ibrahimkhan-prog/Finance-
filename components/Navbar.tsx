@@ -14,20 +14,19 @@ export default function Navbar() {
       pathname === href ? "text-amber-600" : "text-slate-600 hover:text-slate-900"
     }`;
 
-  return (
-    <header className="sticky top-0 z-50 border-b border-slate-100 bg-white/95 backdrop-blur-md">
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="flex items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-amber-500 to-amber-700">
-            <span className="font-display text-sm font-bold text-white">P</span>
+ return (
+  <header className="sticky top-0 z-50 border-b border-slate-100 bg-white/95 backdrop-blur-md">
+    <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <Link href="/" className="flex items-center gap-3">
+        <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-amber-500 to-amber-700">
+          <span className="font-display text-sm font-bold text-white">P</span>
+        </div>
+        <div>
+          <div className="font-display text-lg font-semibold leading-none text-slate-900">
+            PlansTrack
           </div>
-          <div>
-            <div className="font-display text-lg font-semibold leading-none text-slate-900">
-              PlansTrack
-            </div>
-            <div className="mt-0.5 text-xs leading-none text-slate-500">Insurance Advisor</div>
-          </div>
-        </Link>
+        </div>
+      </Link>
 
         <nav className="hidden items-center gap-8 lg:flex">
           {PAGES.map((page) => (
